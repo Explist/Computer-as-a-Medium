@@ -1,8 +1,39 @@
-# Week 13
-We intend for this project to be out final for the semester, and the one we present to the class. The current plan is a dungeoncrawler-like experience where the player navigates through rooms, attempting to escape the Labyrinth they are inside.
+# The Labyrinth
+Team Themus:
+- Brayden Locke
+- Kaden Matos
 
 ## Credits
-- Brayden Locke: Made a Medkit spawn randomly when the level starts, and added switch to disable enemy spawning.
-- Kaden Matos: Created NPC sprites, and implemented dialogue behaviors for them.
+Brayden Locke:
+- Enemy Behaviors
+- UI
+- Dialogue Box
+- Player Combat/Interaction
+- Environment Art
 
-Playthrough Video: https://youtu.be/MR66Jn-ZHuE
+Kaden Matos:
+- Character Sprites/Animation
+- Dialogue Code/Writing
+- Lock/Key Puzzles
+- Vents
+
+## Modifications
+- Switched dialogue to work in a dialogue box
+- Added lock/key puzzle elements
+- Made enemies move around and attack the player
+- Made enemies drop health/mana packs to refill them
+
+## Challenges
+- Code such as the ventilations teleportation
+- Key Mechanics
+- Dialogue
+
+## Future
+- Full cutscenes
+- more levels
+- puzzle variety
+-  Story development
+
+## Links
+Game Zip: https://drive.google.com/file/d/1kxxG5Hfg1vB5iMWXDizC9WvOxDj8eij6/view?usp=sharing
+Playthrough Video: https://youtu.be/4WsuKC5RLzQ
